@@ -1,5 +1,5 @@
 context:
-  version: "0.4.6"
+  version: "0.5.1"
 
 package:
   name: cchecksum
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/cchecksum/cchecksum-${{ version }}.tar.gz
-  sha256: 23c5038b6961b882d35e6a502f7a9e57fde705a59777b85ff2fe837c6e0fcf4e
+  sha256: 8134d56fe14cefc91bc6d8125ca6892da6c78adc31c3b44dc6e572b3a985d838
 
 build:
   script: ${{ PYTHON }} -m pip install . --ignore-installed --no-cache-dir --no-deps -vv
