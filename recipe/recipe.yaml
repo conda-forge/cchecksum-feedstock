@@ -17,16 +17,16 @@ requirements:
   build:
     - ${{ compiler('c') }}
     - ${{ stdlib('c') }}
+    - setuptools_scm
   host:
     - Cython >=3.2.3
     - python
     - pip
     - setuptools
-    - setuptools_scm
   run:
-    - eth-hash
+    # - eth-hash
     - eth-typing
-    - safe-pysha3 >=1.0.0
+    # - safe-pysha3 >=1.0.0
     - python
 
 tests:
