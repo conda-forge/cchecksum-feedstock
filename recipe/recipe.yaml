@@ -24,9 +24,7 @@ requirements:
     - pip
     - setuptools
   run:
-    # - eth-hash
     - eth-typing
-    # - safe-pysha3 >=1.0.0
     - python
 
 tests:
